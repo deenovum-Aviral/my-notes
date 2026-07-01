@@ -1,0 +1,12 @@
+<section class="editor-page">
+  <header>
+    <h1>Create note</h1>
+  </header>
+
+  <app-note-editor
+    submitLabel="Create note"
+    [saving]="loading()"
+    (save)="onSave($event)"
+    (cancel)="onCancel()"
+  />
+</section>

@@ -1,0 +1,16 @@
+<section class="note-list">
+
+  @for (
+    note of notes();
+    track trackByNoteId($index, note)
+  ) {
+
+    <app-note-card
+      [note]="note"
+      (edit)="onEdit($event)"
+      (delete)="onDelete($event)">
+    </app-note-card>
+
+  }
+
+</section>

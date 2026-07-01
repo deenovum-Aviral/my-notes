@@ -1,0 +1,112 @@
+:host {
+  display: block;
+}
+
+.note-card {
+  display: flex;
+  flex-direction: column;
+
+  gap: 1rem;
+
+  padding: 1.25rem;
+
+  background: #ffffff;
+
+  border: 1px solid #e5e7eb;
+
+  border-radius: 12px;
+
+  box-shadow:
+    0 2px 8px rgba(0, 0, 0, 0.05);
+
+  transition:
+    transform 150ms ease,
+    box-shadow 150ms ease;
+}
+
+.note-card:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.note-card__header {
+  margin: 0;
+}
+
+.note-card__title {
+  margin: 0;
+
+  font-size: 1.2rem;
+
+  font-weight: 600;
+
+  color: #111827;
+
+  word-break: break-word;
+}
+
+.note-card__content {
+  display: -webkit-box;
+
+  -webkit-box-orient: vertical;
+
+  -webkit-line-clamp: var(--preview-lines);
+
+  overflow: hidden;
+}
+
+.note-card__content p {
+  margin: 0;
+
+  color: #4b5563;
+
+  white-space: pre-wrap;
+
+  word-break: break-word;
+
+  line-height: 1.6;
+}
+
+.note-card__actions {
+  display: flex;
+
+  justify-content: flex-end;
+
+  gap: 0.75rem;
+}
+
+button {
+  cursor: pointer;
+
+  padding: 0.5rem 1rem;
+
+  border: none;
+
+  border-radius: 8px;
+
+  font-size: 0.95rem;
+
+  transition: background-color 150ms ease;
+}
+
+.secondary-button {
+  background: #2563eb;
+
+  color: white;
+}
+
+.secondary-button:hover {
+  background: #1d4ed8;
+}
+
+.danger-button {
+  background: #dc2626;
+
+  color: white;
+}
+
+.danger-button:hover {
+  background: #b91c1c;
+}

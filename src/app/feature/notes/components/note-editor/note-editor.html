@@ -1,0 +1,37 @@
+<form class="note-editor" [formGroup]="form" (ngSubmit)="onSubmit()">
+  <label class="field">
+    <span>Title</span>
+    <input
+      type="text"
+      formControlName="title"
+      maxlength="120"
+      autocomplete="off"
+      placeholder="Note title"
+    />
+  </label>
+
+  @if (titleControl.touched && titleControl.hasError('required')) {
+    <p class="field-error">Title is required.</p>
+  }
+
+  <label class="field">
+    <span>Content</span>
+    <textarea
+      formControlName="content"
+      maxlength="5000"
+      rows="14"
+      placeholder="Write your note..."
+    ></textarea>
+  </label>
+
+  @if (contentControl.touched && contentControl.hasError('required')) {
+    <p class="field-error">Content is required.</p>
+  }
+
+  <div class="note-editor__actions">
+    <button type="button" class="secondary-button" (click)="onCancel()">Cancel</button>
+    <button type="submit" [disabled]="form.invalid || saving()">
+      {{ saving() ? 'Saving...' : submitLabel() }}
+    </button>
+  </div>
+</form>

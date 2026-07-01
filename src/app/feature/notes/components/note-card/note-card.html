@@ -1,0 +1,34 @@
+@let currentNote = note();
+
+<article class="note-card">
+  <header class="note-card__header">
+    <h3 class="note-card__title">
+      {{ currentNote.title }}
+    </h3>
+  </header>
+
+  <p class="note-card__content" [style]="previewStyle()">
+    {{ currentNote.content }}
+  </p>
+
+  @if (showMetadata()) {
+    <small>
+      Updated
+      {{ currentNote.updatedAt | date: 'mediumDate' }}
+    </small>
+  }
+
+  <footer class="note-card__actions">
+    @if (showEditButton()) {
+      <button type="button" aria-label="Edit note" class="secondary-button" (click)="onEdit()">
+        Edit
+      </button>
+    }
+
+    @if (showDeleteButton()) {
+      <button type="button" aria-label="Delete note" class="danger-button" (click)="onDelete()">
+        Delete
+      </button>
+    }
+  </footer>
+</article>

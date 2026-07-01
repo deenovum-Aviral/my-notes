@@ -1,0 +1,22 @@
+:host {
+  display: block;
+}
+
+.editor-page {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 52rem;
+}
+
+h1,
+.editor-page__status {
+  margin: 0;
+}
+
+h1 {
+  color: #111827;
+}
+
+.editor-page__status {
+  color: #64748b;
+}

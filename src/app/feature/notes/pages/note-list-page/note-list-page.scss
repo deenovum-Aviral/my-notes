@@ -1,0 +1,43 @@
+:host {
+  display: block;
+}
+
+.notes-page {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.notes-page__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+h1,
+p {
+  margin: 0;
+}
+
+h1 {
+  color: #111827;
+}
+
+p {
+  margin-top: 0.25rem;
+  color: #64748b;
+}
+
+button {
+  flex: 0 0 auto;
+  padding: 0.65rem 1rem;
+  border: 0;
+  border-radius: 8px;
+  color: #ffffff;
+  background: #2563eb;
+  cursor: pointer;
+}
+
+.notes-page__status {
+  margin: 0;
+}

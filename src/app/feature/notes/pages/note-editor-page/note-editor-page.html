@@ -1,0 +1,19 @@
+<section class="editor-page">
+  <header>
+    <h1>Edit note</h1>
+  </header>
+
+  @if (selectedNote(); as note) {
+    <app-note-editor
+      submitLabel="Save changes"
+      [note]="note"
+      [saving]="loading()"
+      (save)="onSave($event)"
+      (cancel)="onCancel()"
+    />
+  } @else if (loading()) {
+    <p class="editor-page__status">Loading note...</p>
+  } @else {
+    <p class="editor-page__status">Note could not be loaded.</p>
+  }
+</section>
